@@ -1,0 +1,11 @@
+# OpenAI
+openai
+
+# Pydantic for data validation
+pydantic
+
+# Pandas for data manipulation
+pandas
+
+# Pillow for image processing
+Pillow
